@@ -1,0 +1,9 @@
+build/
+dist/
+*.p12
+*.jks
+*.keystore
+*.apk
+*.class
+*.dex
+__pycache__/
